@@ -1491,6 +1491,11 @@
             "ner": 13796
         },
         {
+            "date": "17.12.2026",
+            "articles": 2906,
+            "ner": 11326
+        },
+        {
             "date": "18.01.2026",
             "articles": 2428,
             "ner": 11271
@@ -2651,8 +2656,8 @@
             "ner": 11928
         }
     ],
-    "total_ner_today": 12393,
-    "total_articles_today": 3022,
-    "total_articles_week": 10985,
-    "total_articles_total": 1469242
+    "total_ner_today": 11326,
+    "total_articles_today": 2906,
+    "total_articles_week": 13891,
+    "total_articles_total": 1472148
 }
